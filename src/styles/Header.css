@@ -1,0 +1,25 @@
+header {
+    padding: clamp(0.5rem, 0.4rem + 0.5vw, 1rem) 0.5rem;
+    background-color: var(--secondary-bg-color);
+    font-size: clamp(1rem, 0.9rem + 0.5vw, 1.5rem);
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+header > img:hover {
+    animation: rotate-ball 2s linear infinite;
+}
+
+@keyframes rotate-ball {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}

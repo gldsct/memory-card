@@ -1,3 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap');
+
+/* CSS Resets */
+
 *, *::before, *::after {
     box-sizing: border-box;
 }
@@ -48,4 +52,18 @@ ul {
 
 li {
   list-style-type: none;
+}
+
+/* End of CSS Resets */
+
+:root {
+    --primary-bg-color: #FFD7C1;
+    --secondary-bg-color: #E59982;
+    --primary-color: black;
+    --secondary-color: #FFD7C1;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: var(--primary-bg-color);
 }

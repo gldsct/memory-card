@@ -1,3 +1,5 @@
+import "../styles/Scores.css";
+
 function Scores ({ currentScore = 0, highScore = 0 }) {
     return (
         <div className = "score-container">

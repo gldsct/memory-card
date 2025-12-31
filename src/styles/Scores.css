@@ -1,0 +1,23 @@
+.score-container {
+    margin: 1rem 0rem;
+
+    display: flex;
+    justify-content: space-around;
+    gap: 0.75rem;
+}
+
+.score-container > div {
+    padding: 1rem;
+    border: 1px solid black;
+    border-radius: 16px;
+    background-color: black;
+    color: var(--secondary-color);
+    font-size: clamp(1rem, 0.2rem + 4vw, 1.15rem);
+    
+    display: flex;
+    gap: 0.75rem;
+}
+
+.score-container h3 {
+    font-size: inherit;
+}

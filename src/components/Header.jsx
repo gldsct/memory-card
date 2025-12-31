@@ -1,3 +1,4 @@
+import "../styles/Header.css";
 import dragonBall from "../assets/dragon-ball.png";
 
 function Header () {

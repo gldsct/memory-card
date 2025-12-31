@@ -1,0 +1,23 @@
+.card-container {
+    margin: 1rem 0;
+}
+
+.card-items {
+    padding: 0rem clamp(0.5rem, -2.65rem + 15.8vw, 10rem);
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+@media (min-width: 1536px) {
+    .card-items {
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    }
+}
+
+@media (min-width: 1920px) {
+    .card-items {
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    }
+}

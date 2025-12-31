@@ -4,7 +4,7 @@ import { shuffleArray } from "../utils/shuffleArray";
 import "../styles/CardContainer.css";
 
 function CardContainer ({ score, highScore, setScore, setHighScore }) {
-    const [order, setOrder] = useState(shuffleArray([1, 2, 3, 4, 5, 10, 11, 12, 13, 14, 17, 20, 30, 31, 32, 65]));
+    const [order, setOrder] = useState(shuffleArray([1, 2, 3, 4, 5, 10, 11, 12, 13, 14, 17, 30]));
     const [memorizedCard, setMemorizedCard] = useState([]);
 
     function clickHandler (id) {
